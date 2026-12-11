@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A short visual story about my passion for motorcycles.">
+<title>My Motorcycle Diary | My World</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}body{font-family:Arial,Helvetica,sans-serif;background:#0b0b0b;color:#f5f5f5;line-height:1.7}header{position:fixed;top:0;left:0;width:100%;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:20px 7%;background:rgba(10,10,10,.85);backdrop-filter:blur(15px);border-bottom:1px solid #ffffff14}.logo{font-size:22px;font-weight:bold;letter-spacing:1px}nav a{color:#aaa;text-decoration:none;margin-left:24px;font-size:14px}nav a:hover,.back:hover{color:white}.article{max-width:900px;margin:auto;padding:150px 25px 80px}.back{display:inline-block;margin-bottom:35px;color:#aaa;text-decoration:none;font-size:14px}.label{color:#aaa;text-transform:uppercase;letter-spacing:3px;font-size:12px;margin-bottom:15px}h1{font-size:clamp(38px,7vw,75px);line-height:1.05;margin-bottom:25px}.intro{font-size:20px;color:#aaa;max-width:700px;margin-bottom:35px}.player{background:#111;border:1px solid #242424;border-radius:18px;overflow:hidden;padding:16px}video{display:block;width:100%;max-height:75vh;aspect-ratio:16/9;object-fit:contain;background:#080808;border-radius:12px}video.ready{aspect-ratio:auto;min-height:180px}.status{color:#aaa;text-align:center;padding:18px 8px 4px;font-size:15px}.status[hidden]{display:none}.back-button{display:inline-block;margin-top:45px;padding:14px 24px;background:white;color:black;text-decoration:none;font-weight:bold;border-radius:30px}footer{text-align:center;padding:40px 20px;border-top:1px solid #1c1c1c;color:#777}@media(max-width:700px){header{padding:18px 5%}nav a{margin-left:10px;font-size:12px}.article{padding:125px 20px 60px}.intro{font-size:18px}.player{padding:10px}}</style>
+</head>
+<body>
+<header><div class="logo">My World</div><nav><a href="index.html">Home</a><a href="index.html#stories">Stories</a><a href="index.html#about">About Me</a></nav></header>
+<main class="article">
+<a class="back" href="index.html#stories">← Back to My World</a>
+<div class="label">Video · Motorcycles</div>
+<h1>My Motorcycle Diary</h1>
+<p class="intro">A short visual story about my passion for motorcycles.</p>
+<div class="player">
+<video controls playsinline preload="metadata" aria-label="My Motorcycle Diary" src="videos/moto3.mp4" onloadedmetadata="this.classList.add('ready');document.getElementById('status').hidden=true" onerror="document.getElementById('status').hidden=false">Your browser does not support HTML video.</video>
+<p class="status" id="status" role="status">Video coming soon. Check back after it has been uploaded.</p>
+</div>
+<a class="back-button" href="index.html#stories">Back to stories →</a>
+</main>
+<footer>© 2026 My World</footer>
+</body>
+</html>
